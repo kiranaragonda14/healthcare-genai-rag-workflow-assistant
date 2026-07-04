@@ -1,0 +1,7 @@
+streamlit
+pandas
+langchain
+faiss-cpu
+openai
+python-dotenv
+pypdf

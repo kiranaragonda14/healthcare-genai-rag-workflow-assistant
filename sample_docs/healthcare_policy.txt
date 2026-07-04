@@ -1,0 +1,15 @@
+Healthcare Supplier Exception Policy
+
+All supplier exception requests must include the supplier name, request reason, business impact, urgency level, and supporting documentation.
+
+Low-risk requests can be reviewed by the operations team.
+
+Medium-risk requests require review from procurement and operations.
+
+High-risk requests require approval from procurement, compliance, and leadership before action is taken.
+
+All decisions must be logged with reviewer name, approval status, date, and source reference.
+
+If required documentation is missing, the request should be returned to the submitter for clarification.
+
+The support team should track each request until closure and provide weekly reporting for pending high-risk exceptions.
